@@ -1,0 +1,19 @@
+name: ELPortals
+version: 0.4.1
+main: de.elportals.ELPortals
+api-version: '26.3'
+description: Independently developed portal plugin for Paper
+softdepend: [Multiverse-Core]
+authors: [Catweasel]
+commands:
+  elportals:
+    description: ELPortals main command
+    usage: /elp help
+    aliases: [elp]
+permissions:
+  elportals.admin:
+    description: Create and manage portals
+    default: op
+  elportals.use:
+    description: Use configured portals
+    default: true

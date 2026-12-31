@@ -1,0 +1,13 @@
+
+# Build files
+target/
+
+# IDE files
+.idea/
+.vscode/
+*.iml
+
+# Backup files
+*.bak
+*.backup*
+*.backup-*

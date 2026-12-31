@@ -1,0 +1,6 @@
+# ELPortals settings
+portal:
+  cooldown-ms: 1500
+  teleport-sound: ENTITY_ENDERMAN_TELEPORT
+  particles: PORTAL
+  particle-count: 18
