@@ -1,4 +1,3 @@
-
 # Build files
 target/
 
@@ -11,3 +10,6 @@ target/
 *.bak
 *.backup*
 *.backup-*
+
+# Local publishing script
+publish-github.sh
