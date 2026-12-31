@@ -10,6 +10,7 @@ A clean-room Paper plugin implementation. No Multiverse-Portals source code is i
 
 ## Build
 Install JDK 25 and Maven, then run `mvn clean package`.
+
 Output: `target/ELPortals-0.4.1.jar`.
 
 ## Commands
@@ -32,4 +33,8 @@ Portal definitions are stored in `plugins/ELPortals/portals.yml`.
 Settings are in `plugins/ELPortals/config.yml`.
 
 ## Status
-Development build, not a production release. The GUI is a read-only portal overview; editing controls and a complete integration test suite are future work. Back up your server before testing.
+Development build. ELPortals provides a graphical portal overview with controls to enable and disable individual portals. Right-clicking a portal displays additional information.
+
+Further features, improvements, and a comprehensive integration test suite are planned for future releases.
+
+Back up your server before testing.
